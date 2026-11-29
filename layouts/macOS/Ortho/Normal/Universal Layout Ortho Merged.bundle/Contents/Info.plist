@@ -15,7 +15,7 @@
 		<key>TISIconIsTemplate</key>
 		<true/>
 		<key>TISInputSourceID</key>
-		<string>com.klayde.keyboardlayout.ulom.ulom</string>
+		<string>com.klayde.keyboardlayout.ulom.keylayout.ULOM</string>
 		<key>TISIntendedLanguage</key>
 		<string>en</string>
 	</dict>
